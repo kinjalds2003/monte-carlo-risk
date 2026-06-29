@@ -2,8 +2,6 @@ import streamlit as st
 import numpy as np
 import pandas as pd
 import matplotlib
-from IPython.core.pylabtools import figsize
-from fontTools.misc.cython import returns
 from datetime import datetime, timedelta
 matplotlib.use('Agg')
 import matplotlib.pyplot as pltty
