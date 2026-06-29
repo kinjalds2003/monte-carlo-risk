@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib
 from datetime import datetime, timedelta
 matplotlib.use('Agg')
-import matplotlib.pyplot as pltty
+import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy.stats import norm
 from sklearn.ensemble import RandomForestClassifier
